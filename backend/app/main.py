@@ -7,7 +7,7 @@ from app.api import auth, crowd_reports, predictions, stations, analytics
 app = FastAPI(title="Crowd Predictor API")
 
 # CORS (important for React frontend)
-app.add_middleware(
+app.add_middleware( 
     CORSMiddleware,
     allow_origins=["*"],  # change in production  
     allow_credentials=True,
