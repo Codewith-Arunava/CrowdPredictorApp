@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 # Import routers
 from app.api import auth, crowd_reports, predictions, stations, analytics 
-
+ 
 app = FastAPI(title="Crowd Predictor API")
 
 # CORS (important for React frontend)
